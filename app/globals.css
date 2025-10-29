@@ -48,6 +48,12 @@ body {
   overflow: hidden;     /* corta as bordas do blur */
 }
 
+.maxW{
+  max-width: 1460px;
+  padding: 0 2%;
+  margin: 0 auto;
+}
+
 /* camada que reaproveita o mesmo background com blur */
 .bgBanner1::before {
   content: "";
